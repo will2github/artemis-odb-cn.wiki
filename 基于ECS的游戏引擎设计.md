@@ -157,12 +157,12 @@ Artemis的一个问题是缺乏跨系统的通信，系统之间唯一共享的�
 
 参考文献
 
-[1] Entity-Component-System-Revisited, http://flohofwoe.blogspot.com/2013/07/entity- component-system-revisited.html?m=1: July 6th, 2013.
-[2] Randy Gaul, Component Based Engine Design, http://www.randygaul.net/2013/05/20/component- based-engine-design/: May 20th, 2013.
-[3] Ted Brown, Fast Entity Component System, http://www.openprocessing.org/sketch/18023: January 18th, 2011.
-[4] Bob Nystrom, Component, http://gameprogrammingpatterns.com/component.html
-[5] Gamadu, Artemis Entity System Framework, http://gamadu.com/artemis/
-[6] Alec Thomas, EntityX, https://github.com/alecthomas/entityx/tree/master/entityx: May 15th, 2014.
-[7] Entity System Wiki, http://entity-systems.wikidot.com/
+* [1] Entity-Component-System-Revisited, http://flohofwoe.blogspot.com/2013/07/entity- component-system-revisited.html?m=1: July 6th, 2013.
+* [2] Randy Gaul, Component Based Engine Design, http://www.randygaul.net/2013/05/20/component- based-engine-design/: May 20th, 2013.
+* [3] Ted Brown, Fast Entity Component System, http://www.openprocessing.org/sketch/18023: January 18th, 2011.
+* [4] Bob Nystrom, Component, http://gameprogrammingpatterns.com/component.html
+* [5] Gamadu, Artemis Entity System Framework, http://gamadu.com/artemis/
+* [6] Alec Thomas, EntityX, https://github.com/alecthomas/entityx/tree/master/entityx: May 15th, 2014.
+* [7] Entity System Wiki, http://entity-systems.wikidot.com/
 
 翻译原文：https://pdfs.semanticscholar.org/829b/9107c32bb20965400d22a6dad14f56b9b7b5.pdf

@@ -10,12 +10,12 @@
   * [[实体|Entity]]
   * [[组件|Component]]
 - **指引**
-  * [[Performance Features]]
-  * [[Custom Game Loop|InvocationStrategy]]
-  * [[Subscriptions|AspectSubscriptionManager]]
+  * [[性能特征|Performance Features]]
+  * [[定制游戏流程|InvocationStrategy]]
+  * [[订阅|AspectSubscriptionManager]]
   * [[Web/iOS/Android/Kotlin|Platforms]]
-  * [[Custom Injection|Customized injection]]
-- **[[Plugins]]**
+  * [[注入定制|Customized injection]]
+- **[[插件]]**
   * [[Serialization API|Serialization]]
   * [[Fluid API - Fast Prototyping|Fluid Entities]]
   * [[Auto Entity References|EntityLinkManager]]

@@ -1,15 +1,15 @@
-- **[[Overview|Home]]**
-- **[[Concepts|Concepts]]**
-- **[[Getting Started|Getting Started]]**
-  * [[Quick Start|Quick Start]]
-  * [[Making a Game|Making a Game]]
-  * [[Best Practices|Best-Practices]]
-- **Using**
-  * [[World]]
-  * [[System]]
-  * [[Entity]]
-  * [[Component]]
-- **More guides**
+- **[[综述|Home]]**
+- **[[概念|Concepts]]**
+- **[[开始|Getting Started]]**
+  * [[快速开始|Quick Start]]
+  * [[创建游戏|Making a Game]]
+  * [[最佳实践|Best-Practices]]
+- **使用**
+  * [[世界|World]]
+  * [[系统|System]]
+  * [[实体|Entity]]
+  * [[组件|Component]]
+- **指引**
   * [[Performance Features]]
   * [[Custom Game Loop|InvocationStrategy]]
   * [[Subscriptions|AspectSubscriptionManager]]

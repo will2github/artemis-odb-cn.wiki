@@ -15,23 +15,23 @@
   * [[订阅|AspectSubscriptionManager]]
   * [[Web/iOS/Android/Kotlin|Platforms]]
   * [[注入定制|Customized injection]]
-- **[[插件]]**
-  * [[Serialization API|Serialization]]
+- **[[插件|plugins]]**
+  * [[序列化API|Serialization]]
   * [[Fluid API - Fast Prototyping|Fluid Entities]]
-  * [[Auto Entity References|EntityLinkManager]]
+  * [[自动实体参考|EntityLinkManager]]
   * [[Actions DSL|Actions Plugin]]
-  * [[Event Bus|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/EventBasics]]
-  * [[System Profiler|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Profiler-Plugin]]
-  * [[Lifecycle Debugger|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Debugger-Plugin]]
-  * [[Singleton Components|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Singleton Plugin]]
-  * [[Creating plugins|Writing Plugins]]
-- **[[Game Gallery]]**
-- **[[Tools and Frameworks|Extensions]]**
-- **[[API reference]]**
+  * [[事件总线|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/EventBasics]]
+  * [[系统度量|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Profiler-Plugin]]
+  * [[生命周期调试|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Debugger-Plugin]]
+  * [[单例组件|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Singleton Plugin]]
+  * [[创建插件|Writing Plugins]]
+- **[[游戏集合|Game Gallery]]**
+- **[[工具和框架|Extensions]]**
+- **[[API参考|API reference]]**
    * [JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/2.2.0/index.html)
-   * [[Module Overview]]
-   * [[Lifecycle - World, Entity, Component|Lifecycles]]
-   * [[System hierarchy|System types]]
-   * [[Annotations]]
-   * [[Platform support|Module-Overview]]
-   * [Benchmarks](https://github.com/junkdog/entity-system-benchmarks)
+   * [[模块总览|Module Overview]]
+   * [[世界、系统、组件什么周期|Lifecycles]]
+   * [[系统结构|System types]]
+   * [[标记|Annotations]]
+   * [[支持平台|Module-Overview]]
+   * [度量数据|Benchmarks](https://github.com/junkdog/entity-system-benchmarks)
